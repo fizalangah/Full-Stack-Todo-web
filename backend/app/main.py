@@ -66,6 +66,8 @@ from app.models.todo import Todo
 from app.models.conversation import Conversation
 from app.models.message import Message
 
+import utils.transport
+import utils.session
 app = FastAPI(title=settings.PROJECT_NAME)
 
 # CORS
